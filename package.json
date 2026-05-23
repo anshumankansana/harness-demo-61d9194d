@@ -1,0 +1,1 @@
+{"name": "demo-app", "scripts": {"lint": "eslint ", "test": "jest"}, "jest": {"test": {"shell": false}}, "eslint": {"shell": false}}
